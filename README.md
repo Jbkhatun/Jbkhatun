@@ -1,6 +1,6 @@
 # Hi, I'm Jubaida Khatun
 
-I'm a second-year Software Engineering student at Ontario Tech University (class of 2029). I enjoy working with a team to build apps that make everyday life a little easier. I'm interested in web development and learning how to use AI to solve practical problems.
+I'm a second-year Software Engineering student at Ontario Tech University (class of 2029). I love writing code, building projects from scratch and figuring out how things work. I'm especially interested in full-stack development and building applications that use AI.
 
 ## Projects I've worked on
 
