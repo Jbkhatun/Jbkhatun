@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Jubaida Khatun
 
-<!--
-**Jbkhatun/Jbkhatun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Software Engineering student at Ontario Tech University (class of 2029). I enjoy working with a team to build apps that make everyday life a little easier. I'm interested in web development and learning how to use AI to solve practical problems.
 
-Here are some ideas to get you started:
+## Projects I've worked on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### LabBuddy
+A shared workspace for lab partners to keep track of tasks, deadlines and progress. We started with a three-person Project Sprint team and continued with a five-person team for SOFE 2800.
+
+I built the Partners tab, including progress bars, task assignment and an automatic task-splitting algorithm. I connected it to Supabase and worked on project planning and GitHub collaboration.
+
+[Live app](https://labbuddy-sofe2800.vercel.app/) | [Original sprint repository](https://github.com/yumnasiddqui/Project-Sprint-Lab-Report-Buddy) | [SOFE 2800 repository](https://github.com/farzeen-coder/labbuddy-sofe2800) | [My pull request](https://github.com/yumnasiddqui/Project-Sprint-Lab-Report-Buddy/pull/2)
+
+### Quad
+**2nd place, Base44 x OTU Pitch Competition (November 2026)**
+
+Two teammates and I built and pitched a campus life app with class schedules, deadlines, study timers, events and study spots. We used Base44 to build the app during the competition.
+
+### Rahma
+**TechNisa Hacks (August 2026)**
+
+Our four-person team built an invite-only community app to help Muslim mothers meet other women nearby. I worked on the branding, logo, slogan and presentation script.
+
+[Devpost submission](https://devpost.com/software/rahma) | [Original team repository](https://github.com/imankamrann/TechNisa) | [My fork](https://github.com/Jbkhatun/rahma-technisa)
+
+## Technical skills
+
+- **Languages:** Java, JavaScript, TypeScript, Python, C++, PHP, HTML and CSS
+- **Web development:** React, Next.js, Tailwind CSS, Supabase, Vercel and Base44
+- **Tools:** Git, GitHub, GitHub Desktop and VS Code
+
+## Find me elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/jubaida-khatun/) | [Devpost](https://devpost.com/Jbkhatun)
